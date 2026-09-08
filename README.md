@@ -1,44 +1,41 @@
-# Transhumanism Forum
+<p align="center"><img src="assets/presentation/banner.png" alt="Research Forum: concept notebook" width="900"></p>
 
-**Open-source discussion platform for transhumanist discourse — BCIs, longevity, gene therapy, AI-human integration**
+# Research Forum
 
-A forum built for serious discussion of human enhancement technologies. Not another subreddit — a purpose-built platform with the features a transhumanist community actually needs.
+A concept for a discussion space covering human-enhancement research, its evidence and its limitations.
 
-## Focus Areas
+**Status: concept only.** This repository is a project brief, not an available
+product. Proposed components below are not implemented features.
 
-- **Brain-computer interfaces** — invasive and non-invasive, Neuralink, Kernel, OpenBCI
-- **Longevity & rejuvenation** — epigenetic reprogramming, senolytics, telomere extension
-- **Gene therapy** — CRISPR applications, genetic enhancement, myostatin inhibition
-- **AI-human integration** — cognitive augmentation, intelligence amplification, exocortex
-- **Nootropics & cognitive enhancement** — pharmacology, stacks, self-experimentation protocols
-- **Cybernetics & augmentation** — prosthetics, sensory expansion, implanted devices
-- **Philosophy & ethics** — posthumanism, morphological freedom, existential risk
+![Proposed workflow and its unresolved design questions](assets/presentation/overview.png)
 
-## Planned Features
+*Conceptual illustration. [Editable artwork and render instructions](scripts/artwork/README.md).*
 
-- **Self-experimentation logs** — structured templates for tracking nootropic stacks, interventions, biomarkers
-- **Preprint & paper discussion** — automatic threads for new arXiv/bioRxiv papers in relevant categories
-- **Reputation system** — not karma. Weighted by expertise verification and contribution quality
-- **Anon publishing** — option to publish self-experiments and data anonymously
-- **Data sharing** — standardized formats for sharing personal biomarker data, genome annotations
-- **Wiki** — community-curated knowledge base on compounds, protocols, technologies
-- **Events** — conferences, meetups, clinical trial recruitment
+## What is here
 
-## Tech Stack (planned)
+A planning document, not a running forum. There is no server, membership system,
+moderation implementation, paper-ingestion service or community dataset in this
+repository.
 
-- Next.js / React (frontend)
-- PostgreSQL (database)
-- Rust or Go (API)
-- Markdown + LaTeX (post formatting)
-- Elasticsearch (paper discovery)
+## Intended scope
 
-## Status
+The original brief covers brain-computer interfaces, longevity research,
+genetics, assistive technology and AI-human interaction. It proposes sourced
+paper discussions, a reference library and structured ways to distinguish
+observations from hypotheses.
 
-🚧 Planning and design phase. Evaluating Discourse vs custom build.
+Discourse versus a custom application is still a design choice. The proposed
+technology list is not an installed or tested stack.
 
-## Design Principles
+## Requirements before launch
 
-- **Evidence-first** — claims need citations
-- **Builder mindset** — not just theory, what are you building/testing?
-- **No pseudoscience** — rigorous but open-minded
-- **Privacy-respecting** — self-experimentation data is sensitive
+Moderation, citations, corrections and privacy controls matter as much as the
+posting interface. Health claims need evidence and should not be presented as
+personalized medical guidance. Sensitive genetic, health and self-experimentation
+data should not be collected or published by default.
+
+## Useful feedback
+
+Describe a research discussion that existing tools handle poorly, or propose a
+moderation rule with a concrete example. Do not submit private health records
+or assume that public posting makes sensitive data safe to share.

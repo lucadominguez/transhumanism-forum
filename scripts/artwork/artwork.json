@@ -1,0 +1,41 @@
+{
+  "title": "Research Forum",
+  "eyebrow": "Concept notebook",
+  "subtitle": [
+    "A forum design brief for",
+    "evidence-led discussion."
+  ],
+  "status": "Concept only \u00b7 No runnable implementation",
+  "motif": "library",
+  "accent": "#4E6550",
+  "footer": "transhumanism-forum",
+  "overview_title": "The proposed workflow",
+  "overview_subtitle": "A map of the design questions, not a claim that these components are implemented.",
+  "nodes": [
+    {
+      "icon": "library",
+      "title": "Read the source",
+      "lines": [
+        "Papers and primary evidence.",
+        "Proposed discussions."
+      ]
+    },
+    {
+      "icon": "network",
+      "title": "Compare interpretations",
+      "lines": [
+        "Questions and counterclaims.",
+        "Proposed community tools."
+      ]
+    },
+    {
+      "icon": "scope",
+      "title": "Maintain standards",
+      "lines": [
+        "Corrections and privacy.",
+        "No live forum here."
+      ]
+    }
+  ],
+  "caveat": "Planning illustration. No implementation, performance result or security guarantee is implied."
+}
